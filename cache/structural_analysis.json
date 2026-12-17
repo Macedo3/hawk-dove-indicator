@@ -1,0 +1,807 @@
+{
+  "2012-04-18": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "A direção é dovish (-1) pois o comunicado informa corte da Selic e ressalta riscos limitados para a inflação e contribuição externa desinflacionária. O guidance é indireto/condicional (0.5): embora diga 'dando seguimento ao processo de ajuste' (sugere continuidade de cortes), não explicita próximos passos nem condicionantes claros, e menciona 'sem viés'. A incerteza é leve (1) por referência à 'fragilidade da economia global', mas não é tratada como eixo central. Não há base para comparar com a reunião anterior, então a mudança de incerteza é 0."
+  },
+  "2012-05-30": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado descreve cenário desinflacionário (riscos limitados para a inflação e contribuição externa desinflacionária) e informa corte da Selic, caracterizando viés dovish. O guidance, porém, é apenas indireto: menciona 'dando seguimento ao processo de ajuste' e 'sem viés', sem sinalizar explicitamente próximos passos. A incerteza é baixa e periférica (menção à fragilidade da economia global, mas sem centralidade no balanço de riscos). Não há base suficiente para comparar com a reunião anterior, então a mudança de incerteza é neutra."
+  },
+  "2012-07-11": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica continuidade do afrouxamento ao dizer que está “dando seguimento ao processo de ajuste” e ao cortar a Selic para 8,00% (direção dovish). Porém, não há sinalização explícita sobre próximos passos além dessa referência geral (guidance indireto/condicional). A incerteza é mencionada de forma leve via ‘fragilidade da economia global’, mas o texto enfatiza riscos ‘limitados’ e contribuição externa desinflacionária, sem colocar a incerteza como eixo central. Não há base no texto para comparar com a reunião anterior, então a mudança é neutra."
+  },
+  "2012-08-29": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado entrega corte de juros e indica que, caso haja novo ajuste, seria feito com 'máxima parcimônia', sugerindo inclinação a desacelerar/encerrar o ciclo de cortes (dovish na margem), mas de forma condicional e sem um caminho claro (guidance indireto). A incerteza aparece de maneira leve via condicionalidade ('se o cenário prospectivo vier a comportar'), sem dominar o texto. Não há base no próprio comunicado para comparar com a reunião anterior, então a mudança de incerteza fica neutra."
+  },
+  "2012-10-10": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica que, após a redução, a estratégia mais adequada é a 'estabilidade das condições monetárias por um período de tempo suficientemente prolongado', sinalizando pausa/manutenção (dovish, -1) de forma direta (explícito, 1). A incerteza aparece como elemento relevante no balanço de riscos via 'complexidade que envolve o ambiente internacional' e a convergência 'ainda que de forma não linear' (nível 2). Não há base no texto para comparar com a reunião anterior, então a mudança é 0."
+  },
+  "2012-11-28": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção da Selic e explicita que a estratégia é a estabilidade das condições monetárias por período suficientemente prolongado, indicando pausa/menor aperto (dovish) com guidance claro. A incerteza é relevante ao mencionar a complexidade do ambiente internacional como elemento do balanço de riscos, mas não domina todo o texto. Não há informação para comparar com a reunião anterior, então a mudança de incerteza é neutra."
+  },
+  "2013-01-16": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza claramente manutenção da Selic e indica que a estratégia é manter condições monetárias estáveis por um período suficientemente prolongado, caracterizando guidance explícito de pausa/estabilidade (dovish vs. continuidade de aperto). A incerteza aparece como relevante ao mencionar a complexidade do ambiente internacional e o balanço de riscos para a inflação, mas não domina todo o texto. Não há referência à comunicação anterior, então não é possível inferir mudança de incerteza."
+  },
+  "2013-03-06": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica manutenção da Selic “sem viés” e não sinaliza preferência por alta ou baixa na próxima reunião (direção neutra). Há apenas guidance condicional/indireto (“irá acompanhar... para então definir os próximos passos”), sem apontar direção concreta. A incerteza é mencionada de forma leve via monitoramento do cenário, sem detalhar balanço de riscos; não há base para inferir mudança de incerteza vs. a reunião anterior."
+  },
+  "2013-04-17": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "Embora tenha havido alta de juros, o comunicado não sinaliza próximos passos (apenas descreve a decisão e os fatores), portanto não há guidance direcional explícito. A incerteza é relevante para o balanço ao enfatizar 'incertezas internas e, principalmente, externas' e recomendar cautela na condução, mas não é o eixo único do texto. Não há referência ao comunicado anterior para inferir mudança na percepção de incerteza."
+  },
+  "2013-05-29": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "A frase inicial ('dando prosseguimento ao ajuste') sinaliza continuidade do ciclo de alta (hawkish), mas não traz indicação prospectiva explícita de próximos passos (tamanho/ritmo/condições), portanto o guidance é indireto (0.5). Não há menção a incerteza, balanço de riscos ou cenário alternativo, então o nível é 0. Sem comunicado anterior para comparar, a mudança é 0."
+  },
+  "2013-07-10": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "Apesar de mencionar que está “dando prosseguimento ao ajuste” (descrição do movimento corrente), o comunicado não sinaliza próximos passos (não indica novas altas, pausa ou fim do ciclo), portanto não há guidance prospectivo claro. Não há menções a incerteza, balanço de riscos ou condicionalidades, logo o nível de incerteza é ausente/irrelevante e não há base para comparar mudança vs. reunião anterior."
+  },
+  "2013-08-28": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica continuidade do ciclo de alta ao dizer 'dando prosseguimento ao ajuste' (direção hawkish), mas não traz orientação explícita sobre próximos passos (sem indicação de magnitude/condição/ritmo), ficando como guidance indireto. Não há menções relevantes a incerteza ou balanço de riscos; sem base para comparar mudança de incerteza vs. reunião anterior."
+  },
+  "2013-10-09": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "Apesar de indicar continuidade do ciclo na decisão (“dando prosseguimento”), o comunicado não traz sinalização prospectiva sobre próximos passos (sem menção a ritmo, extensão ou condições para novas altas/pausa), portanto não há guidance operacional. Não há menções a incerteza ou balanço de riscos; logo, incerteza é ausente e não é possível inferir mudança vs. reunião anterior."
+  },
+  "2013-11-27": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de alta ao afirmar explicitamente que está 'dando prosseguimento ao processo de ajuste' (direção hawkish). Porém, não traz indicação sobre os próximos passos além dessa caracterização geral do ciclo, nem condicionantes ou sinalização quantitativa, então o guidance é apenas parcialmente explícito. Não há menção a incerteza, balanço de riscos ou cenário, logo a incerteza é ausente; sem comunicado anterior para comparação, a mudança de incerteza fica neutra."
+  },
+  "2014-01-15": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado afirma 'dando prosseguimento ao processo de ajuste' e entrega alta de 0,50 p.p., sinalizando continuidade do ciclo (hawkish). Porém, não há indicação explícita sobre próximos passos (magnitude/condição/horizonte), apenas uma referência genérica à continuidade, por isso guidance indireto (0,5). Não há menção a incerteza, balanço de riscos ou condicionalidades; logo, incerteza ausente (0). Sem comunicado anterior para comparar, mudança de incerteza = 0."
+  },
+  "2014-02-26": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado afirma explicitamente a continuidade do processo de ajuste e efetiva nova alta da Selic (“dando prosseguimento...”), o que é hawkish. Porém não traz sinalização direta sobre os próximos passos (ritmo/condição/fim do ciclo), então o guidance é apenas parcial/indireto. Não há menções a incerteza, balanço de riscos ou condicionantes, e também não há informação para comparar com a reunião anterior."
+  },
+  "2014-04-02": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "Apesar da alta de 0,25 p.p., o comunicado não sinaliza continuidade nem encerramento do ciclo; afirma apenas que o Comitê vai monitorar o cenário até a próxima reunião para definir os próximos passos, o que configura guidance condicional/indireto (sem direção clara). Há menção genérica a monitoramento do cenário, sugerindo incerteza leve, sem ser o eixo central. Não há informação sobre a reunião anterior para inferir mudança de incerteza."
+  },
+  "2014-05-28": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão de manter a Selic em 11,00% e explicita ausência de viés, sem indicar próximos passos (sem guidance). Não há menções a riscos, incertezas ou balanço de riscos; portanto, a incerteza não é tratada. Sem conteúdo comparável com a reunião anterior, a mudança de incerteza é classificada como neutra."
+  },
+  "2014-07-16": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão de manter a Selic em 11,00% 'neste momento' e explicita 'sem viés', sem sinalizar próximos passos (sem guidance). Não há menção a balanço de riscos, incertezas ou condicionantes; portanto, o nível de incerteza é ausente/irrelevante e não há base para inferir mudança vs. a reunião anterior."
+  },
+  "2014-09-03": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão de manter a Selic em 11,00% a.a. e explicita que foi 'sem viés', sem indicar inclinação futura para alta, corte ou manutenção prolongada (sem guidance). Não há menções a balanço de riscos, incertezas ou condicionalidades que elevem o papel da incerteza no texto; e não há elementos para comparação com a reunião anterior."
+  },
+  "2014-10-29": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "Apesar da alta da Selic e da avaliação de que o balanço de riscos ficou “menos favorável”, o comunicado não sinaliza próximos passos (não há indicação de continuidade, pausa ou fim do ciclo), portanto não há guidance direcional. A menção ao balanço de riscos existe, mas não estrutura o texto nem traz cenários alternativos detalhados, caracterizando incerteza leve. Não há base no texto para inferir mudança de incerteza em relação à reunião anterior."
+  },
+  "2014-12-03": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do aperto ao afirmar que haverá “esforço adicional de política monetária”, ainda que “com parcimônia” (direção hawkish). O guidance é indireto/condicional, pois não explicita tamanho, horizonte ou compromisso firme de novas altas (apenas tendência). A incerteza aparece de forma leve ao mencionar “efeitos cumulativos e defasados” e “entre outros fatores”, sem detalhar balanço de riscos ou incerteza como eixo central. Não há base no texto para comparar com a reunião anterior, então a mudança é neutra."
+  },
+  "2015-01-21": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão (alta de 0,50 p.p. para 12,25%) e explicita ausência de viés, sem sinalizar próximos passos (sem guidance prospectivo). Não há menções a incerteza, balanço de riscos ou condicionantes, e não há base no texto para comparar mudança de incerteza versus a reunião anterior."
+  },
+  "2015-03-04": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão (alta de 0,50 p.p. para 12,75%) e que foi 'sem viés', sem qualquer sinalização prospectiva sobre próximos passos; também não menciona incertezas ou balanço de riscos, nem há elementos para comparar com a reunião anterior."
+  },
+  "2015-04-29": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão (alta de 0,50 p.p. e “sem viés”), sem sinalização prospectiva sobre próximos passos (logo, sem guidance direcional). Não há menções a incertezas, riscos ou condicionantes que elevem o nível de incerteza, nem base para comparar com a reunião anterior."
+  },
+  "2015-06-03": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O texto apenas informa a decisão (alta de 0,50 p.p. para 13,75%) e a indicação de 'sem viés', sem sinalização prospectiva sobre próximos passos (cortes, pausa ou novas altas). Também não há menção a incertezas, riscos ou condicionantes, portanto o nível de incerteza é ausente e não é possível inferir mudança versus a reunião anterior."
+  },
+  "2015-07-29": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza explicitamente a intenção de manter a Selic em patamar elevado por período suficientemente prolongado (guidance claro), mas não indica novas altas ou cortes à frente (direção futura do ciclo fica neutra/indeterminada). Há menção padrão a cenário, perspectivas e balanço de riscos, sem enfatizar incerteza como elemento central. Não há base no texto para comparar incerteza com a reunião anterior."
+  },
+  "2015-09-02": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção da Selic e reforça a necessidade de manter o patamar por período suficientemente prolongado para convergência da inflação, o que é um guidance indireto/condicional sobre juros estáveis (sem indicar alta ou corte), portanto sem direção clara para aperto ou alívio (0) e com explicitness parcial (0.5). Não há ênfase em incerteza, choques ou assimetria do balanço de riscos (0). Como não há referência comparativa à reunião anterior, a variação de incerteza fica em 0."
+  },
+  "2015-10-21": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção da Selic e indica que o patamar deve ser mantido por período suficientemente prolongado (viés de “higher for longer”), mas sem indicar próxima decisão (corte/alta), portanto direção geral é neutra e o guidance é indireto/condicional. Há menção padrão a “cenário”, “perspectivas” e “balanço de riscos”, sem detalhar incertezas como elemento central. Não há base no texto para comparar a incerteza com a reunião anterior."
+  },
+  "2015-11-25": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 0,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado apenas informa a decisão (manutenção da Selic em 14,25% sem viés) e o placar/votos divergentes, sem qualquer sinalização prospectiva sobre próximos passos (sem guidance). Não há menções a incerteza, riscos, balanço de riscos ou condicionalidades; portanto, incerteza é ausente no texto. Sem comunicado anterior fornecido, não é possível inferir mudança de incerteza, ficando neutra."
+  },
+  "2016-01-20": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado descreve a decisão (manutenção da Selic sem viés) e a divisão de votos, mas não sinaliza próximos passos nem condiciona explicitamente a política futura, portanto não há guidance direcional (0) e a explicitness é nula (0). A incerteza é destacada como fator relevante para a decisão (“elevação das incertezas domésticas e, principalmente, externas”), indicando incerteza importante no balanço (2). Não há referência à reunião anterior para inferir mudança na percepção de incerteza, então (0)."
+  },
+  "2016-03-02": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado descreve a decisão de manter a Selic e informa a divisão de votos, mas não sinaliza próximos passos (sem guidance, portanto sem direção). As incertezas são colocadas como elemento central da avaliação e da decisão, com destaque para as externas (“considerando as incertezas domésticas e, principalmente, externas”), caracterizando incerteza central. Não há referência à reunião anterior, então não é possível inferir mudança na incerteza."
+  },
+  "2016-04-27": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "Apesar de manter a Selic, o comunicado afirma que a inflação elevada e expectativas desancoradas 'não oferecem espaço para flexibilização', sinalizando viés hawkish (contra cortes) sem indicar explicitamente próximos passos (guidance indireto/condicional). Incerteza é apenas implícita (não há seção de riscos ou menção direta a incertezas), e não há informação para comparar com a reunião anterior."
+  },
+  "2016-06-08": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 1,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado mantém a Selic e afirma que a inflação elevada e expectativas desancoradas “não oferecem espaço para flexibilização”, o que sinaliza resistência a cortes, mas não indica próximo passo (alta/manutenção por quanto tempo), ficando como guidance indireto/condicional. Há pouca menção a incerteza; o texto reconhece avanços e ressalta restrições (inflação/expectativas), sem construir um balanço de riscos detalhado. Não há base para comparar a mudança de incerteza com a reunião anterior."
+  },
+  "2016-07-20": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado mantém a Selic, mas sinaliza viés hawkish ao afirmar explicitamente que, dado o cenário básico e o balanço de riscos, “não haver espaço para flexibilização” (fecha a porta para corte no curto prazo). Ainda assim, não há indicação direta de próxima ação (ex.: manter por X reuniões ou subir), então o guidance é apenas parcialmente explícito/condicional. A incerteza é relevante para o balanço de riscos (fragilidade/incertezas externas, incertezas sobre aprovação/implementação de ajustes domésticos), mas não domina todo o texto a ponto de ser o eixo central. Sem acesso ao comunicado anterior, não dá para inferir mudança de incerteza, então fica 0."
+  },
+  "2016-08-31": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado mantém a Selic “sem viés”, mas sinaliza que a próxima movimentação relevante seria de flexibilização ao afirmar que “uma flexibilização das condições monetárias dependerá” de maior confiança no cumprimento das metas, listando condições (choque de alimentos, núcleo/itens sensíveis e redução de incerteza fiscal). Isso dá direção dovish (viés para corte/afrouxamento), porém de forma condicional e sem indicar timing ou magnitude (guidance indireto). A incerteza é relevante no balanço de riscos, especialmente sobre aprovação/implementação do ajuste fiscal e também no externo (EUA), aparecendo como fator-chave para permitir flexibilização, mas não como único eixo do comunicado. Não há base suficiente para inferir mudança versus a reunião anterior, então marco como neutra."
+  },
+  "2016-10-19": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade de flexibilizacao: menciona que a convergencia da inflacao e compativel com flexibilizacao moderada e gradual e que avaliara ritmo e magnitude, condicionando possivel intensificacao a evolucao favoravel de fatores (guidance dovish e explicito). A incerteza e relevante no balanco de riscos (ajustes necessarios envolvem incertezas; incertezas externas e sobre normalizacao nos EUA persistem), mas nao domina todo o texto. Nao ha base para inferir mudanca vs. reuniao anterior, entao fica neutro."
+  },
+  "2016-11-30": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado afirma que a convergência da inflação é compatível com um processo gradual de flexibilização monetária, sinalizando continuidade de alívio (dovish) de forma explícita. Ao mesmo tempo, enfatiza que o cenário externo está “especialmente incerto”, menciona elevada volatilidade e incertezas sobre EUA e reformas, e condiciona magnitude/ritmo do ciclo a projeções/expectativas e ao ambiente externo, tornando a incerteza um eixo central. Não há referência suficiente ao comunicado anterior para inferir mudança de incerteza, portanto mantido 0."
+  },
+  "2017-01-11": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade e até intensificação da flexibilização (“compatível com intensificação da flexibilização monetária em curso”, “novo ritmo de flexibilização”, “extensão do ciclo... dependerão...”), caracterizando guidance dovish e explícito. A incerteza é relevante (cenário externo “bastante incerto”, riscos ligados a reformas e ao processo de desinflação), mas não é o eixo único da decisão, que se ancora em inflação/expectativas e atividade. Não há referência direta para comparar com a reunião anterior, então a mudança de incerteza fica neutra."
+  },
+  "2017-02-22": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado afirma que a convergência da inflação é compatível com o processo de flexibilização monetária e discute a extensão/intensificação do ciclo condicionada a atividade, riscos e expectativas, sinalizando continuidade de cortes (dovish) de forma explícita. A incerteza é relevante, sobretudo no cenário externo e no balanço de riscos em ambas as direções, mas não domina todo o texto a ponto de ser o eixo central. Não há base suficiente no enunciado para inferir mudança de incerteza versus a reunião anterior."
+  },
+  "2017-04-12": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado reforça a continuidade do processo de flexibilização (“compatível com o processo de flexibilização monetária”) e trata de ‘extensão do ciclo’ e ‘ritmo’ como funções condicionais de atividade, riscos e expectativas, sinalizando viés dovish, mas sem compromissos explícitos de próximos passos (guidance condicional). A incerteza é relevante, especialmente no cenário externo (“bastante incerto” e ‘alto grau de incerteza’), compondo o balanço de riscos, porém não domina todo o comunicado (há ampla ênfase também em desinflação e atividade). Não há informação suficiente para comparar com a reunião anterior, então a mudança é neutra."
+  },
+  "2017-05-31": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilização (dovish) e, de forma explícita, indica que na próxima reunião uma redução moderada do ritmo de cortes deve ser adequada. A incerteza é central: o texto repete e eleva o tema (reformas/ajustes), afirma ser o principal fator de risco e destaca maior grau de incerteza nas projeções condicionais; além disso, menciona 'aumento recente da incerteza', indicando alta vs. reunião anterior."
+  },
+  "2017-07-26": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado reforça a continuidade do processo de flexibilização (ciclo de cortes) e discute o ritmo/ extensão como dependentes de condições (atividade, inflação, balanço de riscos e reformas), indicando viés dovish, porém de forma condicional (sem sinalização numérica ou compromisso firme para a próxima reunião). A incerteza é relevante porque o texto menciona repetidamente aumento de incerteza ligado às reformas e a coloca como condicionante para manter o ritmo adiante; em relação à reunião anterior, o próprio comunicado afirma 'recente aumento de incerteza', sugerindo elevação."
+  },
+  "2017-09-06": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilizacao (dovish): afirma que a convergencia da inflacao e compativel com o processo de flexibilizacao, indica que na proxima reuniao ve como adequada uma reducao moderada e anteve encerramento gradual do ciclo. O guidance e explicito (condicionado a 'caso o cenario evolua conforme esperado', mas com direcao e narrativa claras). Ha incerteza relevante no balanco de riscos (riscos em ambas as direcoes), com destaque para reformas/prêmios de risco e reversao do cenario externo. Nao ha base no texto para concluir mudanca de incerteza vs. reuniao anterior."
+  },
+  "2017-10-25": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilizacao (dovish) ao afirmar que a convergencia da inflacao e compatível com o processo de flexibilizacao e, principalmente, ao indicar para a proxima reuniao que, se o cenario evoluir conforme esperado, ve como adequada uma reducao moderada (guidance explicito e claro). A incerteza e relevante via balanco de riscos em ambas as direcoes, com riscos domesticos (reformas/premios de risco) e externos (reversao do cenario favoravel), mas nao domina todo o texto. Nao ha base suficiente para inferir mudanca de incerteza vs. reuniao anterior, entao mantenho 0."
+  },
+  "2017-12-06": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado indica continuidade do ciclo de flexibilização (dovish), ao afirmar que, na próxima reunião, “vê como adequada uma nova redução moderada”, condicionada ao cenário (“caso o cenário básico evolua conforme esperado”), o que configura guidance claro e direto. A incerteza é relevante porque o texto enfatiza balanço de riscos em ambas as direções (reformas/prêmios de risco e reversão do cenário externo) e afirma que a visão para a próxima reunião é “mais suscetível a mudanças ... que nas reuniões anteriores”, caracterizando aumento de incerteza versus o comunicado anterior."
+  },
+  "2018-02-07": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza que, na próxima reunião, o cenário-base leva à 'interrupção do processo de flexibilização', mas admite 'flexibilização moderada adicional' se houver mudanças (direção dovish, porém para pausa/corte condicional). O guidance é explícito ao indicar a preferência por interrupção no cenário central. A incerteza é relevante porque o balanço de riscos é detalhado em ambas as direções (reformas/prêmios de risco e cenário externo) e condiciona os próximos passos, mas não domina todo o texto como eixo único. Não há referência suficiente ao comunicado anterior para inferir mudança na incerteza, então classifico como neutra."
+  },
+  "2018-03-21": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do afrouxamento no curtíssimo prazo (“para a próxima reunião… apropriada uma flexibilização monetária moderada adicional”), ainda que condicional, e indica parada após a próxima (“para reuniões além da próxima… adequada a interrupção”), caracterizando direção dovish com guidance explícito. A incerteza é relevante (balanço de riscos em ambas as direções, com ênfase em riscos fiscais/reformas e cenário externo), mas não domina todo o texto a ponto de ser o eixo central da decisão. Não há base no enunciado para inferir mudança vs. a reunião anterior, então mantido 0."
+  },
+  "2018-05-16": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado traz guidance explícito: 'para as próximas reuniões, o Comitê vê como adequada a manutenção da taxa de juros no patamar corrente' e afirma que ficou 'desnecessária uma flexibilização monetária adicional', sinalizando pausa (não corte) e sem indicar alta; por isso a direção fica neutra (0) e a explicitude é alta (1). A incerteza é relevante (2) porque o texto enfatiza o balanço de riscos em ambas as direções (reformas/prêmios de risco e cenário externo) como parte importante da decisão. Há aumento de incerteza vs. a reunião anterior (+1) pois afirma que o risco ligado ao cenário externo 'se intensificou desde o último Copom'."
+  },
+  "2018-06-20": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado indica manutenção como cenário prescrito (“prescreve manutenção da taxa Selic no nível vigente”) e reforça dependência de dados (“próximos passos... dependerão da evolução...”), sem sinalizar corte ou alta, portanto direção do guidance é neutra (0) e apenas condicional/indireta (0.5). A incerteza é relevante (2) porque o balanço de riscos em duas direções é detalhado (reformas/prêmios de risco, reversão externa, inércia inflacionária) e afeta a função de reação. Há aumento de incerteza vs. reunião anterior (+1) pois o texto explicita que o risco externo “se intensificou desde a reunião anterior”, apesar de mencionar redução do risco de inflação abaixo da meta."
+  },
+  "2018-08-01": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica manutenção da Selic e afirma que o cenário e o balanço de riscos prescrevem manter a taxa no nível vigente, mas evita sinalizar próximo movimento (apenas diz que os próximos passos dependerão de atividade, riscos, projeções e expectativas), caracterizando guidance condicional/indireto. A incerteza é relevante porque o texto detalha riscos em ambas as direções e ressalta que os riscos de alta (reformas e cenário externo) permanecem mais elevados, sendo importante no balanço de riscos, mas não domina todo o comunicado. Não há referência direta ao comunicado anterior para inferir mudança de incerteza."
+  },
+  "2018-09-19": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado reitera que a política segue estimulativa e indica que o estímulo só começará a ser removido gradualmente caso haja piora no cenário prospectivo e/ou no balanço de riscos, o que configura guidance condicional (direção não determinada, mas com viés de reação a deterioração). A incerteza é relevante porque o balanço de riscos é detalhado e enfatiza riscos fiscais/reformas e cenário externo; além disso, afirma explicitamente que esses riscos de alta 'se elevaram', sugerindo aumento de incerteza vs. a reunião anterior."
+  },
+  "2018-10-31": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": -1,
+    "justificativa": "O comunicado indica manutenção da Selic e condiciona a retirada gradual do estímulo a uma eventual piora do cenário prospectivo de inflação e/ou do balanço de riscos, o que configura guidance condicional e indireto (não aponta um movimento-base de alta ou corte, mas explicita reação a deterioração). A incerteza é relevante no balanço de riscos (reformas, prêmios de risco e cenário externo/desafiador), porém não é o eixo único do texto. Há indicação explícita de menor assimetria do balanço de riscos vs. a reunião anterior, sugerindo redução da incerteza."
+  },
+  "2018-12-12": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção: afirma que o cenário básico e o balanço de riscos ‘prescrevem manutenção da Selic no nível vigente’ e que os próximos passos dependerão de atividade, riscos e expectativas (guidance condicional, sem viés claro para alta ou baixa). A incerteza é relevante porque o texto dá peso ao balanço de riscos em ambas as direções, destaca riscos fiscais/reformas e cenário externo, e explicita mudanças internas no balanço (elevação do risco de ociosidade e arrefecimento do risco de frustração de reformas), mas sem evidência suficiente para comparar o nível agregado de incerteza com a reunião anterior, então marco como sem mudança."
+  },
+  "2019-02-06": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção da Selic (“prescreve manutenção...”) e condiciona os próximos passos à evolução de atividade, balanço de riscos e expectativas, sem apontar direção futura clara (nem corte nem alta) — guidance indireto/condicional. A incerteza é relevante, sobretudo via cenário externo (disputas comerciais, Brexit) e risco doméstico de frustração com reformas, compondo o balanço de riscos (assimetria). Não há base suficiente para comparar formalmente a mudança de incerteza vs. a reunião anterior; embora mencione arrefecimento de riscos inflacionários desde o último Copom, isso não implica claramente menor incerteza geral, então fica neutro."
+  },
+  "2019-03-20": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção da Selic no nível vigente e reforça dependência de dados (atividade, balanço de riscos, projeções/expectativas), sem indicar viés claro de alta ou de corte, o que torna a direção do guidance ambígua (0) e sua explicitude indireta/condicional (0.5). A incerteza é relevante no texto, tanto no cenário externo (diversas incertezas e volatilidade) quanto no doméstico (reformas/prêmios de risco), embora o Copom afirme balanço de riscos simétrico; além disso, menciona a necessidade de observar a economia com menor grau de incerteza ao longo do tempo (nível 2). Para a mudança vs. reunião anterior, há menções mistas (alguns riscos externos recuaram, outros aumentaram) sem conclusão clara de aumento/redução do nível de incerteza, portanto 0."
+  },
+  "2019-05-08": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza, de forma condicional, que o cenário básico e o balanço de riscos ‘prescrevem manutenção da Selic no nível vigente’ e que os próximos passos dependerão de atividade, balanço de riscos e expectativas (guidance indireto/condicional, mais de viés de pausa do que de corte ou alta). Ao mesmo tempo, reforça que a política monetária segue ‘estimulativa’ e destaca que a avaliação demanda tempo e não será concluída no curto prazo, sugerindo ausência de direção firme para o próximo movimento (direção líquida ambígua = 0). A incerteza aparece como relevante no balanço de riscos (reformas, prêmios de risco e cenário externo) e é mencionada explicitamente como grau de incerteza ao qual a economia segue exposta, mas não é o eixo único da decisão (nível 2). Sem texto da reunião anterior, não há base para inferir mudança de incerteza (0)."
+  },
+  "2019-06-19": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza como cenário-base a manutenção da Selic (“prescreve manutenção...”), mas também afirma que os próximos passos dependerão de atividade, balanço de riscos e expectativas, sem indicar viés claro de alta ou baixa (direção neutra). O guidance é condicional/indireto (não há indicação de próximo movimento, apenas dependência de dados). A incerteza é relevante: há balanço de riscos em ambas as direções e destaque para risco fiscal/reformas como “preponderante”, além de riscos externos. Não há referência suficiente à reunião anterior para inferir mudança de incerteza, apesar de mencionar necessidade de ‘redução do grau de incerteza’."
+  },
+  "2019-07-31": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado afirma que a conjuntura prescreve política estimulativa e que a consolidação do cenário benigno 'deverá permitir ajuste adicional no grau de estímulo', sinalizando continuidade de cortes (dovish) de forma explícita, ainda que condicionada aos dados. A incerteza é relevante porque o balanço de riscos tem fatores em ambas as direções e o risco de frustração com reformas (e reversão do cenário externo) é dito preponderante, mas não domina todo o texto como eixo único. Não há base no enunciado para comparar com o comunicado anterior, então a mudança de incerteza fica neutra."
+  },
+  "2019-09-18": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza viés de continuidade do afrouxamento ao afirmar que a consolidação do cenário benigno 'deverá permitir ajuste adicional' (direção dovish), mas condiciona explicitamente os próximos passos à evolução da atividade, balanço de riscos e expectativas e ainda ressalta que isso 'não restringe' a próxima decisão (guidance indireto/condicional). A incerteza é relevante: menciona cenário externo incerto, riscos de desaceleração global e, sobretudo, riscos fiscais/reformas afetando prêmios de risco e inflação, compondo o balanço de riscos em ambas as direções. Sem acesso ao comunicado anterior, não é possível inferir mudança de incerteza, portanto 0."
+  },
+  "2019-10-30": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do afrouxamento: afirma que a evolução do cenário prescreve nova redução de 0,50 p.p. e que a consolidação do cenário benigno deverá permitir um ajuste adicional de igual magnitude (guidance dovish e explícito). Ao mesmo tempo, destaca incertezas relevantes no balanço de riscos (especialmente sobre canais de transmissão do estímulo, risco externo e reformas), mas sem colocá-las como eixo único da decisão, além de recomendar cautela em eventuais novos ajustes. Não há referência direta suficiente ao comunicado anterior para inferir mudança de incerteza, então mantém-se 0."
+  },
+  "2019-12-11": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado entrega um viés levemente dovish ao reiterar que a conjuntura prescreve política monetária estimulativa e ao ancorar a decisão em inflação prospectiva compatível com a meta, mas não sinaliza explicitamente novos cortes (próximos passos dependem de dados e requerem cautela), tornando o guidance indireto/condicional. A incerteza é relevante: há balanço de riscos em duas direções e destaque para incerteza nos canais de transmissão, além de riscos externos e de reformas; não há base no texto para afirmar mudança vs. a reunião anterior."
+  },
+  "2020-02-05": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza claramente pausa: afirma que é “adequada a interrupção do processo de flexibilização monetária” após o ciclo de cortes, o que aponta para menos afrouxamento à frente (dovish/pausa) e é guidance explícito. A incerteza é relevante, mas não o eixo central: há “recente aumento de incerteza” no externo e um balanço de riscos com fatores em ambas as direções (ociosidade vs. estímulo monetário, externo e reformas). Não há base suficiente no texto para comparar com a reunião anterior, então a mudança é marcada como neutra."
+  },
+  "2020-03-18": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance explícito de manutenção da Selic no novo patamar (“vê como adequada a manutenção...”), mas sem sinalizar claramente o próximo movimento (condiciona a decisão a novas informações e alerta que relaxamentos adicionais podem ser contraproducentes), resultando em direção líquida neutra. A incerteza é central: pandemia, volatilidade e ‘variância maior do que a usual’/‘elevou a variância do seu balanço de riscos’ estruturam a decisão e o balanço de riscos. Não há comunicado anterior para comparação direta; portanto, a mudança de incerteza é classificada como neutra."
+  },
+  "2020-05-06": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza explicitamente a possibilidade de novo corte (“considera um último ajuste, não maior do que o atual”), portanto o guidance aponta para mais afrouxamento (dovish) e é claro/quantificado (condicional, mas direto). A incerteza é central: o texto enfatiza “elevada incerteza doméstica”, “variância maior do que a usual” e que a definição dos próximos passos depende de novas informações e da redução das incertezas fiscais. Não há referência suficiente ao comunicado anterior para inferir mudança de incerteza, então mantém-se 0."
+  },
+  "2020-06-17": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica viés ainda dovish ao afirmar que a conjuntura ‘prescreve estímulo monetário extraordinariamente elevado’ e ao admitir ‘eventual ajuste futuro ... residual’, sugerindo no máximo ajustes pequenos adicionais (ou manutenção), mas sem compromisso firme — por isso o guidance é indireto/condicional (0,5), condicionado à evolução da pandemia, expectativas e principalmente à incerteza fiscal. A incerteza é central (3): repetida como ‘acima da usual’, ‘variância maior do que a usual’ e ‘espaço remanescente ... é incerto’, sendo chave para ‘definir seus próximos passos’. Sem comunicado anterior para comparação, a mudança de incerteza fica em 0."
+  },
+  "2020-08-05": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado reduz a Selic, mas sinaliza que o espaço remanescente para mais estímulo 'deve ser pequeno' e que eventuais ajustes dependerão de fiscal/inflação, ao mesmo tempo em que afirma não antever reduções no grau de estímulo (i.e., não indica alta) — resultando em direção líquida ambígua (0) com guidance condicional/indireto (0,5). A incerteza é tratada como elemento central ('incerteza... acima da usual', 'variância maior do que a usual', riscos ligados a pandemia e fiscal), sustentando nível 3. Não há referência suficiente à reunião anterior para inferir mudança na incerteza, então 0."
+  },
+  "2020-09-16": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz forward guidance explícito: o Copom 'não pretende reduzir o grau de estímulo monetário' salvo se expectativas/projeções estiverem próximas da meta e condiciona isso ao regime fiscal e à ancoragem de expectativas (guidance claro, porém dependente de condições). A direção não é de aperto nem de alívio imediato: sinaliza manutenção do estímulo/juros baixos e limita espaço para mais cortes por prudência, resultando em direção líquida ambígua (0). A incerteza é central (volta várias vezes: pandemia, retirada de estímulos, crescimento acima do usual, 'balanço de riscos de variância maior do que a usual'), estruturando a decisão e o guidance. Não há referência direta à reunião anterior para inferir mudança, então fica 0."
+  },
+  "2020-10-28": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado reafirma explicitamente o forward guidance de que o Copom “não pretende reduzir o grau de estímulo monetário” enquanto condições forem satisfeitas, ou seja, sinaliza compromisso de não cortar mais (viés hawkish em relação a novos cortes/mais estímulo) e de manutenção do estímulo atual. A incerteza é central: menciona repetidamente incerteza elevada (externo, crescimento doméstico) e diz que o balanço de riscos tem “variância maior do que a usual”, com assimetria altista via risco fiscal. Não há base no texto para comparar com a reunião anterior, então a mudança de incerteza fica neutra."
+  },
+  "2020-12-09": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado reafirma o forward guidance (não pretende reduzir o grau de estímulo monetário enquanto condições forem satisfeitas) e diz que as condições ainda estão satisfeitas (sinal dovish de manutenção), mas também indica que “em breve” as condições podem deixar de ser satisfeitas e que isso não implica mecanicamente alta de juros (sinalização mista/condicional). Portanto, direção líquida fica ambígua (0) com guidance indireto/condicional (0,5). A incerteza é relevante: menciona explicitamente incerteza acima do usual e ‘variância maior do que a usual’ no balanço de riscos, além de riscos fiscais/pandemia como determinantes (2). Não há referência suficiente ao comunicado anterior para inferir mudança de incerteza (0)."
+  },
+  "2021-01-20": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado extingue explicitamente o forward guidance e afirma que a política voltará a seguir a análise usual do balanço de riscos; ao mesmo tempo, ressalta que o fim do guidance não implica mecanicamente alta de juros e que a conjuntura ainda prescreve estímulo elevado — deixando a direção futura sem sinal claro (direção=0) apesar de indicar o regime de reação adiante (explicitness=0,5). A incerteza é mencionada como acima do usual e relevante para o balanço de riscos (variância maior do que a usual; incerteza elevada ligada à pandemia e atividade), mas não domina todo o comunicado (uncertainty_level=2). Não há referência suficiente ao comunicado anterior para inferir mudança de incerteza, então mantém-se 0."
+  },
+  "2021-03-17": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente hawkish ao afirmar que, para a próxima reunião, “a menos de uma mudança significativa... o Comitê antevê a continuação do processo de normalização parcial... com outro ajuste da mesma magnitude”, sinalizando nova alta de 0,75 p.p. (direção +1; explicitness 1). A incerteza é relevante (2) porque é mencionada como “acima da usual” e como “balanço de riscos de variância maior do que a usual”, além de condicionar o guidance à evolução de projeções, atividade e riscos, mas não domina todo o texto a ponto de ser o eixo central (não 3). Sem acesso ao comunicado anterior para comparação, a mudança de incerteza é classificada como 0."
+  },
+  "2021-05-05": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente hawkish ao afirmar que, para a próxima reunião, o Comitê antevê a continuação do processo de normalização com outro ajuste da mesma magnitude (sinalização explícita de nova alta). A explicitação é alta (1) porque há indicação direta de ação na reunião seguinte, ainda que condicional à evolução de dados. A incerteza é relevante (2) pois o texto destaca variância maior do que a usual e menciona incerteza acima da usual e riscos fiscais assimétricos no balanço de riscos, mas não faz disso o eixo único da decisão. Não há base no texto para comparar de forma objetiva com o comunicado anterior, então a mudança de incerteza fica em 0."
+  },
+  "2021-06-16": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance hawkish e explícito ao afirmar que, para a próxima reunião, o Comitê ‘antevê a continuação do processo de normalização monetária com outro ajuste da mesma magnitude’, além de indicar normalização rumo ao juro neutro (direção de aperto e continuidade do ciclo). A incerteza é relevante (variância maior do que a usual; riscos em ambas as direções; incerteza externa elevada e risco fiscal), mas não domina todo o texto como eixo único. Não há base suficiente no texto para comparar objetivamente com a reunião anterior, então a mudança de incerteza fica neutra."
+  },
+  "2021-08-04": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente hawkish ao afirmar que é apropriado um ciclo de elevação para patamar acima do neutro e ao antecipar explicitamente ‘outro ajuste da mesma magnitude’ na próxima reunião (direção +1; explicitness 1). A incerteza é colocada como elemento central ao mencionar ‘balanço de riscos de variância maior do que a usual’, além de listar riscos relevantes em ambas as direções, com ênfase na assimetria altista via risco fiscal (uncertainty_level 3). Não há referência comparativa direta com a reunião anterior que permita concluir mudança na incerteza, portanto 0."
+  },
+  "2021-09-22": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado é hawkish: afirma que é apropriado que o ciclo de aperto avance para território contracionista e, sobretudo, antevê explicitamente outro ajuste da mesma magnitude na próxima reunião (guidance claro). A incerteza é relevante, mas não o eixo central: menciona ‘balanço de riscos de variância maior do que a usual’ e condiciona os passos futuros a atividade/balanço de riscos/expectativas. Não há base suficiente no texto para comparar com a reunião anterior, então a mudança de incerteza fica neutra."
+  },
+  "2021-10-27": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance hawkish e explícito: afirma que “o ciclo de aperto monetário avance ainda mais no território contracionista” e antevê “outro ajuste da mesma magnitude” na próxima reunião. A incerteza é relevante (mas não o eixo central), ao mencionar “balanço de riscos de variância maior do que a usual”, assimetria altista e riscos fiscais/desancoragem. Não há base suficiente para inferir mudança de incerteza vs. a reunião anterior, então mantido 0."
+  },
+  "2021-12-08": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do aperto (ciclo deve avançar significativamente em território contracionista) e traz guidance explícito para a próxima reunião ao antever “outro ajuste da mesma magnitude” (hawkish e claro). A incerteza é relevante: menciona ambiente externo pior, risco de nova onda/Ômicron e destaca “balanço de riscos de variância maior do que a usual”, além de risco fiscal/desancoragem, afetando a decisão e os passos futuros. Não há texto da reunião anterior para comparar, então a mudança de incerteza fica neutra (0)."
+  },
+  "2022-02-02": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado indica continuidade do aperto (hawkish) ao afirmar que o ciclo deve avançar significativamente em território contracionista e que o Comitê irá perseverar até consolidar desinflação e ancoragem das expectativas; embora sinalize redução do ritmo, isso não implica pausa/corte, apenas calibragem. O guidance é explícito ao antecipar como mais adequada a redução do ritmo nos próximos passos e condicionar ajustes à convergência da inflação. A incerteza é central: destaca ambiente externo menos favorável, Covid e, principalmente, arcabouço fiscal mantendo elevado o risco de desancoragem, com balanço de riscos de variância maior que a usual e assimetria altista. Não há base no texto para comparar com a reunião anterior, então a mudança de incerteza é neutra."
+  },
+  "2022-03-16": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente hawkish ao afirmar que o ciclo de aperto deve “continuar avançando significativamente” e ao antecipar “outro ajuste da mesma magnitude” na próxima reunião (direção +1 e explicitude 1). A incerteza é tratada como eixo central: deterioração externa, volatilidade recente, adoção de cenário alternativo, risco de desancoragem e menção explícita de “incerteza ao redor de seus cenários” e “variância ainda maior do que a usual” (nível 3). Como não há texto da reunião anterior para comparação direta, a mudança de incerteza é classificada como 0."
+  },
+  "2022-05-04": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance hawkish e explícito ao afirmar que o ciclo de aperto deve “continuar avançando significativamente” e que, na próxima reunião, “antecê como provável uma extensão do ciclo com um ajuste de menor magnitude”. A incerteza é central: menciona deterioração externa, volatilidade, e repete que a conjuntura é “particularmente incerta e volátil”, com “incerteza maior do que o usual” e “variância ainda maior do que a usual” no balanço de riscos, além de indicar cautela adicional. Não há base no próprio texto para comparar com a reunião anterior, então a mudança é marcada como 0."
+  },
+  "2022-06-15": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado sinaliza continuidade do aperto: afirma que o ciclo deve seguir “avançando significativamente em território ainda mais contracionista” e antevê “um novo ajuste, de igual ou menor magnitude” na próxima reunião (direção hawkish e guidance explícito). A incerteza é central: o texto repete que a conjuntura é “particularmente incerta e volátil”, que a variância do balanço de riscos é maior que o usual e que isso motivou a decisão e a necessidade de cautela. Além disso, declara que a incerteza “é maior do que o usual e cresceu desde a última reunião”, indicando aumento vs. o comunicado anterior."
+  },
+  "2022-08-03": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente hawkish ao afirmar que o ciclo de aperto deve “continuar avançando significativamente em território ainda mais contracionista” e ao sinalizar “ajuste residual, de menor magnitude, na próxima reunião” (direção e magnitude explicitadas, ainda que com alguma condicionalidade). A incerteza é tratada como eixo central: “maior do que o usual”, “variância ainda maior do que a usual”, “conjuntura particularmente incerta e volátil” e necessidade de “cautela adicional”, afetando diretamente a decisão e o balanço de riscos. Não há texto da reunião anterior para comparar, então a mudança é classificada como 0."
+  },
+  "2022-09-21": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza estratégia de manutenção da Selic por período prolongado (viés de pausa), mas também afirma que pode retomar o ciclo de ajuste se a desinflação não ocorrer como esperado, o que torna a direção líquida do guidance ambígua (0) e condicional (0,5). A incerteza é tratada como eixo central da decisão, explicitamente descrita como 'maior do que o usual' e com 'variância ainda maior do que a usual' no balanço de riscos, justificando nível 3. Não há referência comparativa direta com a reunião anterior para inferir mudança de incerteza, então 0."
+  },
+  "2022-10-26": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção por período prolongado e vigilância, com viés de reação (pode ajustar passos futuros e ‘não hesitará em retomar o ciclo’ se a desinflação/frustração ocorrer), o que configura guidance condicional e sem direção única (nem corte/pausa dovish, nem continuidade de alta base). A incerteza é tratada como eixo central (‘maior do que o usual’, ‘particularmente incerta e volátil’, variância maior do que a usual) e explicitamente usada para justificar a decisão. Como não há texto da reunião anterior para comparação, a mudança de incerteza fica em 0."
+  },
+  "2022-12-07": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza manutenção por período prolongado, mas com viés de aperto: afirma que irá “perseverar” até consolidar desinflação/ancoragem e que “não hesitará em retomar o ciclo de ajuste” se a desinflação não ocorrer como esperado (guidance hawkish, porém condicional). O guidance existe, mas é predominantemente contingente (retomar ajuste se necessário), sem indicar ação imediata, portanto explicitness parcial (0,5). A incerteza é central: o texto repete que a incerteza é “maior do que o usual”, destaca a incerteza fiscal como elemento-chave e vincula a decisão ao aumento da variância do balanço de riscos (nível 3). Não há referência direta à reunião anterior para comparar, então a mudança é neutra (0)."
+  },
+  "2023-02-01": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado sinaliza manutenção prolongada com viés de aperto: afirma que seguirá vigilante, vai perseverar até consolidar desinflação/ancoragem e “não hesitará em retomar o ciclo de ajuste” se a desinflação não ocorrer, o que é hawkish, porém condicional (não pré-compromete alta). A incerteza é central: declara explicitamente que é “maior do que o usual”, com variância elevada no balanço de riscos e destaque para incerteza fiscal. Há aumento vs. reunião anterior ao dizer que as expectativas em prazos mais longos “têm mostrado deterioração … desde a última reunião”, reforçando percepção de maior incerteza."
+  },
+  "2023-03-22": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado mantém a Selic, mas sinaliza viés hawkish ao enfatizar manutenção por período prolongado com perseverança até desinflação e reancoragem, e ao afirmar que “não hesitará em retomar o ciclo de ajuste” se a desinflação não ocorrer como esperado (direção +1 e guidance explícito = 1). A incerteza é tratada como eixo central: ambiente externo deteriorado, volatilidade elevada, expectativas desancoradas e, de forma direta, “a incerteza... é maior do que o usual” (nível = 3). Há indicação clara de aumento de incerteza vs. a reunião anterior (“elevou a incerteza” e “maior do que o usual”), apesar de notar redução pontual via reoneração de combustíveis (mudança = +1)."
+  },
+  "2023-05-03": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": -1,
+    "justificativa": "O comunicado reforça a necessidade de manter política monetária restritiva por período prolongado e explicita assimetria para o aperto ao afirmar que ‘não hesitará em retomar o ciclo de ajuste’ se a desinflação não evoluir (direção hawkish). O guidance, porém, é condicional (manutenção prolongada + possibilidade de alta se necessário), sem sinalizar um próximo passo certo, portanto parcialmente explícito. A incerteza é central: episódios bancários externos, expectativas desancoradas e incerteza fiscal são tratados como elementos-chave do balanço de riscos e justificam vigilância. Há menção de que a apresentação do arcabouço fiscal reduziu parte da incerteza, indicando leve queda vs. percepção anterior."
+  },
+  "2023-06-21": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza viés hawkish ao enfatizar que o processo desinflacionário será mais lento, que as expectativas seguem desancoradas e que a estratégia adequada é manter a Selic em nível restritivo por período prolongado, ‘perseverando’ até consolidar desinflação e ancoragem. Contudo, não há instrução explícita do próximo passo (alta/corte), pois o texto condiciona decisões à dinâmica inflacionária, expectativas, hiato e balanço de riscos (guidance indireto/condicional). A incerteza é relevante por aparecer no monitoramento do estresse bancário externo e, principalmente, na ‘incerteza residual’ sobre o arcabouço fiscal e seus impactos (além do balanço de riscos em ambas as direções), mas não domina todo o comunicado; sem acesso ao texto da reunião anterior, a variação de incerteza fica como neutra."
+  },
+  "2023-08-02": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilização (dovish) ao afirmar que os membros, unanimemente, anteveem redução de mesma magnitude nas próximas reuniões, condicionada ao cenário esperado, o que torna o guidance explícito e claro. A incerteza é relevante (externo incerto; balanço de riscos em ambas as direções; dependência da evolução de inflação, expectativas, hiato e riscos para a magnitude total do ciclo), mas não domina todo o texto como eixo principal. Não há referência suficiente ao comunicado anterior para inferir mudança de incerteza, portanto 0."
+  },
+  "2023-09-20": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilizacao ao afirmar, de forma direta, que os membros anteveem reducao de mesma magnitude nas proximas reunioes (guidance dovish e explicito). Ao mesmo tempo, enfatiza condicionalidade relevante (magnitude total dependera da dinamica inflacionaria, expectativas, hiato e balanco de riscos) e descreve ambiente externo mais incerto e riscos em ambas as direcoes, tornando a incerteza um elemento importante, mas nao o eixo unico da decisao. Sem acesso ao texto da reuniao anterior, nao ha base para afirmar mudanca de incerteza (0)."
+  },
+  "2023-11-01": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance claramente dovish ao sinalizar continuidade do ciclo de flexibilização: 'unanimemente, anteveem redução de mesma magnitude nas próximas reuniões' (corte de 0,50 p.p.). A explicitação é alta (direta, com magnitude e horizonte próximo), embora condicional a 'em se confirmando o cenário esperado'. A incerteza é central, pois o texto afirma que a conjuntura, especialmente pelo cenário internacional, 'é mais incerta do que o usual e exige cautela', além de reforçar dependência de dados e balanço de riscos. Não há referência direta ao comunicado anterior para comparar mudança de incerteza, então fica neutro."
+  },
+  "2023-12-13": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilização: além do corte de 0,50 p.p., afirma explicitamente que, se o cenário esperado se confirmar, os membros anteveem redução de mesma magnitude nas próximas reuniões (guidance dovish e claro). Ao mesmo tempo, enfatiza que a magnitude total dependerá da dinâmica inflacionária/expectativas/hiato/balanço de riscos e destaca que o cenário internacional segue incerto e exige cautela, tornando a incerteza relevante para o balanço de riscos, mas não o eixo central. Como não há referência direta suficiente ao comunicado anterior para comparar a incerteza (apenas diz que o externo está 'menos adverso'), a variação é classificada como neutra."
+  },
+  "2024-01-31": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilização (dovish) ao afirmar que, confirmando o cenário esperado, os membros anteveem redução de mesma magnitude nas próximas reuniões (guidance explícito). Ao mesmo tempo, ressalta que a conjuntura, especialmente pelo cenário internacional, segue incerta e exige cautela, além de condicionar a magnitude total do ciclo à evolução de inflação/expectativas/hiato/balanço de riscos, tornando a incerteza relevante para o balanço de riscos. Não há base no texto para comparar com a reunião anterior, portanto a mudança de incerteza fica neutra."
+  },
+  "2024-03-20": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de flexibilização ao afirmar que, se o cenário esperado se confirmar, o Comitê antevê redução de mesma magnitude na próxima reunião (guidance dovish e explícito). Ao mesmo tempo, a incerteza é colocada como elemento central: o texto diz que as conjunturas doméstica e internacional estão mais incertas e que a elevação da incerteza exige maior flexibilidade na condução, indicando aumento de incerteza vs. a reunião anterior."
+  },
+  "2024-05-08": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade de postura contracionista e cautela, mas, ao ter reduzido a Selic e afirmar que a extensão/adequação de ajustes futuros dependerá do compromisso com a convergência (condicional, sem indicar ritmo ou próximas decisões), o guidance direcional para juros aponta mais para continuidade do ciclo de flexibilização (dovish) do que para aperto. A orientação é indireta/condicional (não há ‘próximo passo’ explícito), logo explicitness intermediária. A incerteza é eixo central: ‘incerteza elevada e persistente’ no exterior e ‘conjunturas ... devem se manter mais incertas’, repetido como motivo para maior cautela. Sem acesso ao comunicado anterior, não há base suficiente para inferir mudança na incerteza."
+  },
+  "2024-06-19": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado interrompe o ciclo de cortes e enfatiza que a política monetária deve permanecer contracionista por tempo suficiente, com desancoragem de expectativas, projeções elevadas e resiliência da atividade — sinalizando viés hawkish (postura mais dura/menos espaço para cortes). Contudo, não há indicação direta do próximo passo (manter vs. voltar a cortar/subir), apenas condicionalidade ('eventuais ajustes futuros...'), portanto o guidance é indireto/condicional. A incerteza é central: menciona 'incerteza elevada e persistente' no externo e afirma que conjunturas doméstica e internacional 'seguem mais incertas', exigindo cautela. Sem acesso ao comunicado anterior, a variação de incerteza é codificada como neutra (0)."
+  },
+  "2024-07-31": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O texto reforça viés mais duro ao enfatizar que a política monetária deve permanecer contracionista por tempo suficiente, com ‘maior cautela’, ‘maior vigilância’ e possibilidade de ‘eventuais ajustes futuros’ condicionados à convergência (direção hawkish). Contudo, não há indicação operacional clara (ex.: próxima decisão/caminho da Selic), então o guidance é sobretudo condicional/indireto (0,5). A incerteza é central: o comunicado abre destacando incerteza externa, menciona cenário global incerto, riscos em ambas as direções, sensibilidade a variáveis de mercado/expectativas e fiscal, e usa isso como eixo para justificar cautela e vigilância (nível 3). Não há base explícita no texto fornecido para comparar com a reunião anterior; portanto, mudança de incerteza fica neutra (0)."
+  },
+  "2024-09-18": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado descreve cenário com assimetria altista no balanço de riscos, expectativas desancoradas e afirma que o quadro “demanda uma política monetária mais contracionista”, além de mencionar “ciclo ora iniciado”, o que sinaliza viés hawkish (direção +1). Contudo, o guidance para próximas decisões é condicional (“ritmo... e magnitude total... dependerão da evolução...”), sem indicação direta de próximos passos, tornando-o indireto/condicional (explicitness 0,5). Há incerteza relevante, especialmente no externo (dúvidas sobre desaceleração/desinflação e postura do Fed) e na transmissão via fiscal/ativos, influenciando o balanço de riscos (nível 2). Como não há referência comparativa à reunião anterior no texto, a mudança de incerteza fica em 0."
+  },
+  "2024-11-06": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "A direção do guidance é hawkish: o texto afirma que o cenário “demanda uma política monetária mais contracionista” e reforça assimetria altista no balanço de riscos, além de ter entregue alta de 0,50 p.p. Porém, não há indicação direta de novo aumento ou do próximo passo; o comunicado condiciona “o ritmo” e a “magnitude total do ciclo” à evolução de inflação, expectativas, hiato e balanço de riscos, tornando-o indireto/condicional (0,5). A incerteza é relevante (2) por ser explicitamente mencionada no externo (EUA/Fed) e por destacar que a política fiscal afeta prêmios de risco e câmbio, elementos que entram no balanço de riscos. Não há referência à reunião anterior para inferir mudança de incerteza, então fica 0."
+  },
+  "2024-12-11": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": -1,
+    "justificativa": "O comunicado é claramente hawkish ao afirmar que o cenário exige política monetária “ainda mais contracionista” e ao antecipar “ajustes de mesma magnitude nas próximas duas reuniões” (guidance direcional e explícito). A incerteza é relevante para o balanço de riscos (ambiente externo desafiador, dúvidas sobre Fed, assimetria altista e lista de riscos), mas não é o eixo principal da decisão, que é a materialização de riscos e deterioração do cenário. Além disso, o texto diz explicitamente que o cenário está “menos incerto” que na reunião anterior, indicando queda de incerteza."
+  },
+  "2025-01-29": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 2,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado é hawkish porque descreve desancoragem adicional das expectativas, inflação/atividade resilientes e conclui que isso “exige uma política monetária mais contracionista”, além de sinalizar nova alta. O guidance é explícito ao afirmar que o Comitê “antevê… um ajuste de mesma magnitude na próxima reunião” (condicional, mas claro). A incerteza é relevante: há destaque para dúvidas sobre Fed/desinflação, assimetria altista no balanço de riscos e dependência de dados/fiscal, mas o texto ainda entrega um guidance firme para a próxima reunião, então não é o eixo central. Não há base suficiente no enunciado para comparar com o comunicado anterior, então a mudança de incerteza fica neutra."
+  },
+  "2025-03-19": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza continuidade do ciclo de aperto (elevação de 1,00 p.p. e referência explícita a “ciclo de aperto monetário em curso”), com guidance claro ao antever “um ajuste de menor magnitude na próxima reunião” condicionado ao cenário esperado; apesar de indicar desaceleração do ritmo, ainda é hawkish por apontar novo aumento. A incerteza é tratada como eixo central (“elevada incerteza” no externo e doméstico, balanço de riscos assimétrico altista e condicionantes múltiplos para a extensão do ciclo). Não há base explícita para comparar com o comunicado anterior, então a mudança de incerteza fica neutra."
+  },
+  "2025-05-07": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "Há sinalização de cautela e flexibilidade para a próxima reunião (“demanda cautela adicional… flexibilidade para incorporar os dados”), sem compromisso com novas altas ou pausa, o que deixa a direção do guidance ambígua (0) e apenas indireta/condicional (0.5). A incerteza é tema dominante e repetido (ambiente externo “particularmente incerto”, “elevada incerteza”, riscos “mais elevados do que o usual”), além de condicionar a atuação futura, caracterizando incerteza central (3). Não há referência explícita à reunião anterior para inferir mudança na incerteza, então atribui-se 0."
+  },
+  "2025-06-18": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza que, se o cenário esperado se confirmar, o Comitê antecipa uma interrupção no ciclo de alta para avaliar os efeitos acumulados, o que indica direção de pausa (dovish) apesar do tom vigilante e da possibilidade de retomar o ajuste. O guidance é explícito ao usar “antecipa” e condicionar a pausa à confirmação do cenário. A incerteza é central: o texto destaca ambiente externo “particularmente incerto”, volatilidade de ativos, riscos (alta e baixa) “mais elevados do que o usual” e ressalta cautela, colocando a incerteza como eixo relevante da decisão. Não há base suficiente no texto para comparar formalmente com a reunião anterior, então a mudança é classificada como neutra."
+  },
+  "2025-07-30": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado explicita manutenção dos juros e a intenção de prolongar a pausa para avaliar os efeitos do aperto já feito, condicionando próximos passos aos dados (“antecipa continuação na interrupção...”, “poderão ser ajustados”, “não hesitará em retomar”). Isso dá guidance claro de pausa (explícito), porém com viés de reação simétrico/assimétrico ao risco (retomada do ajuste se necessário) e ênfase em juros contracionistas por período prolongado, o que torna a direção líquida mais neutra do que dovish. A incerteza é central (“mais adverso e incerto”, “elevada incerteza”, “riscos... mais elevados do que o usual”, cautela como eixo), mas não há base suficiente para afirmar mudança vs. reunião anterior, então marco 0."
+  },
+  "2025-09-17": {
+    "guidance_direction_e": 1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza viés hawkish ao reforçar necessidade de política “significativamente contracionista por período bastante prolongado” e ao afirmar que “não hesitará em retomar o ciclo de ajuste” se necessário, apesar de manter a Selic. O guidance é condicional (retomada do ajuste ‘caso julgue apropriado’ e avaliação sobre se manter por longo período é suficiente), portanto não é uma sinalização direta de alta iminente. A incerteza é central e reiterada (ambiente externo incerto, riscos elevados, tarifas, fiscal, “cenário de maior/elevada incerteza” exigindo cautela). Sem texto da reunião anterior, não há base para inferir mudança na percepção, então fica neutro."
+  },
+  "2025-11-05": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza estratégia-base de manter a Selic em nível corrente por período bastante prolongado, mas sem indicar corte ou alta como cenário central; ao mesmo tempo, explicita que pode ajustar passos futuros e que não hesitará em retomar o ciclo de ajuste se apropriado, deixando a direção futura condicional (guidance indireto). A incerteza é eixo central (\"elevada incerteza\", riscos mais elevados que o usual, tarifas/EUA, tensão geopolítica), orientando a ênfase em cautela e vigilância. Não há referência direta ao comunicado anterior para inferir mudança na percepção de incerteza, então fica neutro."
+  },
+  "2025-12-10": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado traz guidance explícito de manutenção da Selic em nível contracionista por período bastante prolongado, com vigilância e opção de retomar o ciclo de ajuste se necessário. Isso sinaliza postura restritiva e assimétrica contra a inflação, mas a direção para o próximo movimento (alta vs. corte) não é indicada como cenário-base, ficando dependente dos dados; por isso a direção é classificada como neutra (pausa prolongada com viés de alta contingente). A incerteza é central: o texto repete 'elevada/maior incerteza', lista riscos bilateralmente elevados e enfatiza cautela devido a fatores externos (EUA, geopolítica, tarifas) e fiscais domésticos. Não há base suficiente para inferir mudança vs. reunião anterior, então fica 0."
+  },
+  "2026-01-28": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 1,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado sinaliza direção de alívio ao afirmar que o Comitê “antecipa, em se confirmando o cenário esperado, iniciar a flexibilização da política monetária em sua próxima reunião”, o que caracteriza guidance dovish e explícito (há indicação temporal e condicionalidade clara). A incerteza é tratada como eixo central (“ambiente externo ainda se mantém incerto”, “elevada incerteza”, “postura de cautela”, “riscos ... mais elevados do que o usual”), estruturando o balanço de riscos e a comunicação da estratégia. Não há base textual para comparar com a reunião anterior, então a mudança de incerteza é classificada como neutra."
+  },
+  "2026-03-18": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado indica continuidade de um processo de alívio ao mencionar “início ao ciclo de calibração” após manter juros em patamar contracionista e ao reforçar que “passos futuros do processo de calibração” podem incorporar novas informações (direção dovish, mas sem explicitar ritmo ou próximos movimentos). O texto coloca a incerteza como eixo central (“forte aumento da incerteza”, “incerteza ... elevada consideravelmente”, falta de clareza sobre duração/efeitos dos conflitos) e afirma que os riscos, já elevados, “se intensificaram”, sugerindo aumento de incerteza vs. a reunião anterior."
+  },
+  "2026-04-29": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado indica viés dovish ao afirmar que o Comitê 'decidiu reduzir a taxa básica de juros' e que seguirá o 'processo de calibração', com possibilidade de 'ajustes no ritmo e extensão', sugerindo continuidade flexível do alívio, mas sem compromisso firme com novos cortes. Por isso, a direção é de alívio (-1), porém com explicitude apenas parcial/condicional (0.5), já que os passos futuros dependerão de novas informações. A incerteza é claramente central (3): o texto menciona 'forte aumento da incerteza', 'incerteza elevada consideravelmente' e a coloca no centro da decisão e do guidance. Como o próprio comunicado afirma elevação considerável da incerteza, a variação frente à reunião anterior é de aumento (+1)."
+  },
+  "2026-06-17": {
+    "guidance_direction_e": -1,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 0,
+    "justificativa": "O comunicado tem viés dovish no guidance porque afirma que o Comitê julgou apropriado 'dar sequência ao ciclo', reduzindo a Selic, e destaca que diferentes trajetórias de juros são compatíveis com a convergência da inflação, além de mencionar suavização dos agregados macroeconômicos. Ainda assim, o guidance não é totalmente explícito para a próxima reunião, pois condiciona os próximos passos a novas informações e enfatiza cautela, o que torna a sinalização apenas parcial/condicional. A incerteza é claramente central: o texto fala em 'forte aumento da incerteza', cenário 'marcado por maior incerteza' e projeções sujeitas a incertezas acima do usual, fazendo disso um eixo central da decisão. Para a mudança versus a reunião anterior, não há base comparativa suficiente no enunciado, então a classificação é neutra."
+  },
+  "2026-08-05": {
+    "guidance_direction_e": 0,
+    "guidance_explicitness_e": 0.5,
+    "uncertainty_level_e": 3,
+    "uncertainty_change_e": 1,
+    "justificativa": "O comunicado não sinaliza de forma clara novo aperto nem continuidade inequívoca de cortes; após reduzir juros, afirma que a magnitude total do ciclo dependerá de novas informações e enfatiza 'serenidade e cautela', o que torna o guidance direcionalmente ambíguo, porém ainda presente de forma condicional. A incerteza é central no texto: aparece no ambiente externo, no cenário doméstico, no balanço de riscos e na justificativa final da condução da política monetária, com menções a 'significativo aumento da incerteza' e 'cenário de maior incerteza'. Isso também sugere aumento de incerteza em relação à reunião anterior."
+  }
+}
